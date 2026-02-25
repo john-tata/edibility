@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edibility — Premium Infused Edibles</title>
+  <meta name="description" content="Edibility crafts premium infused edibles — brownies, cookies, gummies, cloudcream and more. Quality you can taste." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="nav-header" id="navbar">
+    <div class="nav-inner container">
+      <a href="#home" class="nav-logo">Edibility</a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home"  class="nav-link">Home</a>
+        <a href="#menu"  class="nav-link">Menu</a>
+        <a href="#guide" class="nav-link">Dosage Guide</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Order</a>
+      </nav>
+      <button class="nav-cta" onclick="scrollToSection('contact')">Order Now</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home"  class="mobile-link" onclick="closeMobileMenu()">Home</a>
+      <a href="#menu"  class="mobile-link" onclick="closeMobileMenu()">Menu</a>
+      <a href="#guide" class="mobile-link" onclick="closeMobileMenu()">Dosage Guide</a>
+      <a href="#about" class="mobile-link" onclick="closeMobileMenu()">About</a>
+      <a href="#contact" class="mobile-link" onclick="closeMobileMenu()">Order</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="home">
+      <div class="hero-bg-pattern"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow reveal">Premium Infused Edibles</p>
+        <h1 class="hero-title reveal delay-1">
+          Crafted for<br /><em>the curious</em><br />palate.
+        </h1>
+        <p class="hero-sub reveal delay-2">
+          Handcrafted brownies, cookies, gummies, cloudcream and more —<br />
+          each bite engineered for flavour and effect.
+        </p>
+        <div class="hero-actions reveal delay-3">
+          <button class="btn-primary" onclick="scrollToSection('menu')">Explore Menu</button>
+          <button class="btn-ghost"  onclick="scrollToSection('guide')">Dosage Guide</button>
+        </div>
+        <p class="hero-note reveal delay-4">✦ Extra potency available on any item for +₦2,000</p>
+      </div>
+      <div class="hero-deco deco-1"></div>
+      <div class="hero-deco deco-2"></div>
+
+      <!-- Scrolling product photo strip -->
+      <div class="hero-strip">
+        <div class="strip-track">
+          <div class="strip-item"><img src="brownies.jpeg"   alt="Brownies"    /><span>Brownies</span></div>
+          <div class="strip-item"><img src="chocolate.jpeg"  alt="Chocolate"   /><span>Chocolate</span></div>
+          <div class="strip-item"><img src="gummies2.jpeg"   alt="Gummies"     /><span>Gummies</span></div>
+          <div class="strip-item"><img src="chinchin.jpeg"   alt="Chin-Chin"   /><span>Chin-Chin</span></div>
+          <div class="strip-item"><img src="cloudcream.jpeg" alt="Cloudcream"  /><span>Cloudcream</span></div>
+          <div class="strip-item"><img src="gummies.jpeg"    alt="Gummies"     /><span>Gummies</span></div>
+          <div class="strip-item"><img src="chinchin3.jpeg"  alt="Chin-Chin"   /><span>Chin-Chin</span></div>
+          <!-- Duplicates for seamless loop -->
+          <div class="strip-item" aria-hidden="true"><img src="brownies.jpeg"   alt="" /><span>Brownies</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="chocolate.jpeg"  alt="" /><span>Chocolate</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="gummies2.jpeg"   alt="" /><span>Gummies</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="chinchin.jpeg"   alt="" /><span>Chin-Chin</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="cloudcream.jpeg" alt="" /><span>Cloudcream</span></div> <div class="strip-item" aria-hidden="true"><img src="brownies.jpeg"   alt="" /><span>Brownies</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="chocolate.jpeg"  alt="" /><span>Chocolate</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="gummies2.jpeg"   alt="" /><span>Gummies</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="chinchin.jpeg"   alt="" /><span>Chin-Chin</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="cloudcream.jpeg" alt="" /><span>Cloudcream</span></div>
+           <div class="strip-item" aria-hidden="true"><img src="brownies.jpeg"   alt="" /><span>Brownies</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="chocolate.jpeg"  alt="" /><span>Chocolate</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="gummies2.jpeg"   alt="" /><span>Gummies</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="chinchin.jpeg"   alt="" /><span>Chin-Chin</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="cloudcream.jpeg" alt="" /><span>Cloudcream</span></div>
+           <div class="strip-item" aria-hidden="true"><img src="brownies.jpeg"   alt="" /><span>Brownies</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="chocolate.jpeg"  alt="" /><span>Chocolate</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="gummies2.jpeg"   alt="" /><span>Gummies</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="chinchin.jpeg"   alt="" /><span>Chin-Chin</span></div>
+          <div class="strip-item" aria-hidden="true"><img src="cloudcream.jpeg" alt="" /><span>Cloudcream</span></div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FEATURED PRODUCTS
+    ============================================================ -->
+    <section class="featured" id="featured">
+      <div class="container">
+        <div class="section-label reveal">Our Favourites</div>
+        <h2 class="section-title reveal delay-1">Bestsellers</h2>
+        <div class="featured-grid">
+
+          <article class="feat-card reveal delay-1" onclick="openProductModal('brownies')" role="button" tabindex="0" aria-label="View Brownies details">
+            <div class="feat-card-img">
+              <img src="brownies.jpeg" alt="Edibility Brownies — fudgy chocolate-chip slices" />
+              <span class="feat-badge">Most Popular</span>
+              <div class="feat-overlay"><span>View Details →</span></div>
+            </div>
+            <div class="feat-card-body">
+              <h3>Signature Brownies</h3>
+              <p>Red Velvet, Chocolate, Vanilla & Mixed. Dense, fudgy, precisely dosed.</p>
+              <div class="feat-card-footer">
+                <span class="feat-price">From ₦4,000</span>
+                <button class="btn-sm" onclick="event.stopPropagation();openProductModal('brownies')">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="feat-card reveal delay-2" onclick="openProductModal('gummies')" role="button" tabindex="0" aria-label="View Gummies details">
+            <div class="feat-card-img">
+              <img src="gummies2.jpeg" alt="Edibility Gummies — colourful infused jellies" />
+              <span class="feat-badge">Fan Favourite</span>
+              <div class="feat-overlay"><span>View Details →</span></div>
+            </div>
+            <div class="feat-card-body">
+              <h3>Artisan Gummies</h3>
+              <p>Soft, fruity infused gummies in vibrant colours. Discreet, fun, perfectly dosed.</p>
+              <div class="feat-card-footer">
+                <span class="feat-price">₦7,000</span>
+                <button class="btn-sm" onclick="event.stopPropagation();openProductModal('gummies')">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="feat-card reveal delay-3" onclick="openProductModal('cloudcream')" role="button" tabindex="0" aria-label="View Cloudcream details">
+            <div class="feat-card-img">
+              <img src="cloudcream.jpeg" alt="Edibility Cloudcream — infused ice cream on a dark cone" />
+              <span class="feat-badge">Signature</span>
+              <div class="feat-overlay"><span>View Details →</span></div>
+            </div>
+            <div class="feat-card-body">
+              <h3>Cloudcream</h3>
+              <p>Infused ice cream served on a dark cone. Creamy, indulgent, uniquely elevated.</p>
+              <div class="feat-card-footer">
+                <span class="feat-price">₦8,000</span>
+                <button class="btn-sm" onclick="event.stopPropagation();openProductModal('cloudcream')">View Details</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY EDIBILITY
+    ============================================================ -->
+    <section class="why" id="why">
+      <div class="container">
+        <div class="section-label reveal">Why Choose Us</div>
+        <h2 class="section-title reveal delay-1">The Edibility<br /><em>Difference</em></h2>
+        <div class="why-grid">
+          <div class="why-card reveal delay-1"><div class="why-icon">◈</div><h4>Premium Quality</h4><p>We source only the finest ingredients. Every batch is handcrafted from scratch — never mass-produced.</p></div>
+          <div class="why-card reveal delay-2"><div class="why-icon">◈</div><h4>Consistent Dosing</h4><p>Every product is precisely measured. You get a reliable, predictable experience — every single time.</p></div>
+          <div class="why-card reveal delay-3"><div class="why-icon">◈</div><h4>Flavour First</h4><p>We never sacrifice taste. Our edibles taste as good as they perform. Guests often forget they're infused.</p></div>
+          <div class="why-card reveal delay-4"><div class="why-icon">◈</div><h4>Custom Orders</h4><p>Gift boxes, infused cakes, mix & match packs — bespoke requests welcome, 24–48 hr turnaround.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FULL MENU
+    ============================================================ -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-label reveal">Full Menu</div>
+        <h2 class="section-title reveal delay-1">What We Offer</h2>
+        <p class="section-sub reveal delay-2">All items available in standard potency. Add extra potency for +₦2,000.</p>
+
+        <div class="menu-tabs reveal delay-3" role="tablist">
+          <button class="menu-tab active" data-filter="all"        role="tab" aria-selected="true">All</button>
+          <button class="menu-tab" data-filter="brownies"          role="tab">Brownies</button>
+          <button class="menu-tab" data-filter="cookies"           role="tab">Cookies</button>
+          <button class="menu-tab" data-filter="cupcakes"          role="tab">Cupcakes</button>
+          <button class="menu-tab" data-filter="other-treats"      role="tab">Other Treats</button>
+          <button class="menu-tab" data-filter="special"           role="tab">Special Orders</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+
+          <!-- BROWNIES -->
+          <div class="menu-category-header" data-cat="brownies"><span class="cat-pill">Brownies</span><p class="cat-note">Red Velvet · Chocolate · Vanilla · Mixed</p></div>
+
+          <article class="menu-card" data-category="brownies" onclick="openProductModal('brownies')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="chocolate.jpeg" alt="Brownie slice" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Brownies — 2 Slices</h3><p class="menu-item-desc">A starter pack. Two fudgy slices in your chosen flavour. Perfect for first-timers.</p></div><span class="menu-price">₦4,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('brownies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="brownies" onclick="openProductModal('brownies')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="brownies.jpeg" alt="Brownie loaf" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Brownies — 3 Slices</h3><p class="menu-item-desc">Three rich, dense slices. Great for sharing or a solo night in.</p></div><span class="menu-price">₦6,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('brownies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="brownies" onclick="openProductModal('brownies')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="chocolate2.jpeg" alt="Brownie duo on plate" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Brownies — 4 Slices</h3><p class="menu-item-desc">Four slices — the perfect small group pack. Mix flavours on request.</p></div><span class="menu-price">₦8,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('brownies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="brownies" onclick="openProductModal('brownies')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="brownies.jpeg" alt="Brownie pack" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Brownies — 6 Slices</h3><p class="menu-item-desc">Six slices for a relaxed gathering. Consistently dosed across every piece.</p></div><span class="menu-price">₦12,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('brownies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="brownies" onclick="openProductModal('brownies')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="chocolate.jpeg" alt="Brownie small pan" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Brownies — Small Pan</h3><p class="menu-item-desc">A full small pan — ideal for events or stocking up. Rich, moist, unforgettable.</p></div><span class="menu-price">₦18,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('brownies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="brownies" onclick="openProductModal('brownies')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="brownies.jpeg" alt="Brownie big pan" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Brownies — Big Pan</h3><p class="menu-item-desc">Enough for a full event. Best ordered 24 hours in advance.</p></div><span class="menu-price">₦24,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('brownies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <!-- COOKIES -->
+          <div class="menu-category-header" data-cat="cookies"><span class="cat-pill">Cookies</span><p class="cat-note">Chocolate · Red Velvet · Vanilla (flavours on preorder)</p></div>
+
+          <article class="menu-card" data-category="cookies" onclick="openProductModal('cookies')" role="button" tabindex="0">
+            <div class="menu-card-photo menu-card-photo--placeholder cookies-ph"><span>🍪</span></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Cookies — 3 Pieces</h3><p class="menu-item-desc">Three thick-cut cookies. Crisp edges, chewy centres, bold flavour.</p></div><span class="menu-price">₦5,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('cookies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="cookies" onclick="openProductModal('cookies')" role="button" tabindex="0">
+            <div class="menu-card-photo menu-card-photo--placeholder cookies-ph"><span>🍪</span></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Cookies — 6 Pieces</h3><p class="menu-item-desc">Half a dozen cookies. Shareable or a personal stash for the week.</p></div><span class="menu-price">₦10,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('cookies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="cookies" onclick="openProductModal('cookies')" role="button" tabindex="0">
+            <div class="menu-card-photo menu-card-photo--placeholder cookies-ph"><span>🍪</span></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Cookies — 12 Pieces</h3><p class="menu-item-desc">A dozen artisan cookies. Perfect for gifting, events, or long weekends.</p></div><span class="menu-price">₦20,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('cookies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="cookies" onclick="openProductModal('cookies')" role="button" tabindex="0">
+            <div class="menu-card-photo menu-card-photo--placeholder cookies-ph"><span>🍪</span></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Cookies — 24 Pieces</h3><p class="menu-item-desc">Two dozen cookies for large gatherings or wholesale. Order a day ahead.</p></div><span class="menu-price">₦40,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('cookies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <!-- CUPCAKES -->
+          <div class="menu-category-header" data-cat="cupcakes"><span class="cat-pill">Cupcakes</span><p class="cat-note">Beautifully frosted, precisely dosed mini cakes</p></div>
+
+          <article class="menu-card" data-category="cupcakes" onclick="openProductModal('cupcakes')" role="button" tabindex="0">
+            <div class="menu-card-photo menu-card-photo--placeholder cupcakes-ph"><span>🧁</span></div>
+            <div class="menu-card-content"><div class="menu-card-header"><div><h3 class="menu-item-name">Cupcakes — 2 Pieces</h3><p class="menu-item-desc">Two luscious cupcakes. An intimate treat for one or two.</p></div><span class="menu-price">₦4,000</span></div><div class="menu-card-actions"><span class="menu-detail-tag">Details →</span></div></div>
+          </article>
+          <article class="menu-card" data-category="cupcakes" onclick="openProductModal('cupcakes')" role="button" tabindex="0">
+            <div class="menu-card-photo menu-card-photo--placeholder cupcakes-ph"><span>🧁</span></div>
+            <div class="menu-card-content"><div class="menu-card-header"><div><h3 class="menu-item-name">Cupcakes — 3 Pieces</h3><p class="menu-item-desc">Three frosted cupcakes. Great for birthdays and celebrations.</p></div><span class="menu-price">₦6,000</span></div><div class="menu-card-actions"><span class="menu-detail-tag">Details →</span></div></div>
+          </article>
+          <article class="menu-card" data-category="cupcakes" onclick="openProductModal('cupcakes')" role="button" tabindex="0">
+            <div class="menu-card-photo menu-card-photo--placeholder cupcakes-ph"><span>🧁</span></div>
+            <div class="menu-card-content"><div class="menu-card-header"><div><h3 class="menu-item-name">Cupcakes — 6 Pieces</h3><p class="menu-item-desc">Half a dozen cupcakes. Each individually dosed.</p></div><span class="menu-price">₦12,000</span></div><div class="menu-card-actions"><span class="menu-detail-tag">Details →</span></div></div>
+          </article>
+          <article class="menu-card" data-category="cupcakes" onclick="openProductModal('cupcakes')" role="button" tabindex="0">
+            <div class="menu-card-photo menu-card-photo--placeholder cupcakes-ph"><span>🧁</span></div>
+            <div class="menu-card-content"><div class="menu-card-header"><div><h3 class="menu-item-name">Cupcakes — 8 Pieces</h3><p class="menu-item-desc">Eight cupcakes — event-ready, elegantly packaged, consistently dosed.</p></div><span class="menu-price">₦18,000</span></div><div class="menu-card-actions"><span class="menu-detail-tag">Details →</span></div></div>
+          </article>
+
+          <!-- OTHER TREATS -->
+          <div class="menu-category-header" data-cat="other-treats"><span class="cat-pill">Other Treats</span><p class="cat-note">Something for every preference</p></div>
+
+          <article class="menu-card" data-category="other-treats" onclick="openProductModal('chinchin')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="chin-chin.jpeg" alt="Chin Chin bag on plate" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Chin-Chin</h3><p class="menu-item-desc">Crispy, golden, bite-sized infused chin chin. Snackable, addictive, perfectly dosed.</p></div><span class="menu-price">₦8,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('chinchin')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="other-treats" onclick="openProductModal('gummies')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="gummies.jpeg" alt="Gummies in container" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Gummies</h3><p class="menu-item-desc">Soft, fruity infused gummies in multiple flavours. Discreet and fun.</p></div><span class="menu-price">₦7,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('gummies')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="other-treats" onclick="openProductModal('chocolate')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="chocolate2.jpeg" alt="Chocolate brownie bar" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Chocolate Bar</h3><p class="menu-item-desc">Premium infused chocolate bar — Vanilla and Dark Chocolate. Smooth and refined.</p></div><span class="menu-price">₦7,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('chocolate')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="other-treats" onclick="openProductModal('cloudcream')" role="button" tabindex="0">
+            <div class="menu-card-photo"><img src="cloudcream.jpeg" alt="Cloudcream ice cream" loading="lazy" /></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">Cloudcream</h3><p class="menu-item-desc">Infused ice cream served on a dark cone. Creamy, indulgent, elevated.</p></div><span class="menu-price">₦8,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('cloudcream')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="other-treats" onclick="openProductModal('cloudtails')" role="button" tabindex="0">
+            <div class="menu-card-photo menu-card-photo--placeholder cloudtails-ph"><span>🍹</span></div>
+            <div class="menu-card-content">
+              <div class="menu-card-header"><div><h3 class="menu-item-name">CloudTails</h3><p class="menu-item-desc">An infused cocktail crafted for the discerning palate. Sip slowly, savour fully.</p></div><span class="menu-price">₦8,000</span></div>
+              <div class="menu-card-actions"><span class="menu-guide-tag" onclick="event.stopPropagation();openGuideModal('cloudtails')">📋 Dosage Guide</span><span class="menu-detail-tag">Details →</span></div>
+            </div>
+          </article>
+
+          <!-- SPECIAL ORDERS -->
+          <div class="menu-category-header" data-cat="special"><span class="cat-pill">Special Orders</span><p class="cat-note">Preorder only — contact us to arrange</p></div>
+
+          <article class="menu-card special-card" data-category="special">
+            <div class="menu-card-photo menu-card-photo--placeholder special-ph"><span>🎁</span></div>
+            <div class="menu-card-content"><div class="menu-card-header"><div><h3 class="menu-item-name">Gift Boxes</h3><p class="menu-item-desc">A bespoke gift box — items and canna paraphernalia of your choice. Beautifully packaged.</p></div><span class="menu-price">₦50k+</span></div><div class="menu-card-actions"><span class="menu-detail-tag" onclick="scrollToSection('contact')">Order Now →</span></div></div>
+          </article>
+
+          <article class="menu-card special-card" data-category="special">
+            <div class="menu-card-photo menu-card-photo--placeholder special-ph"><span>🧈</span></div>
+            <div class="menu-card-content"><div class="menu-card-header"><div><h3 class="menu-item-name">Canna Butter</h3><p class="menu-item-desc">Premium infused butter for home cooking. Versatile, potent, crafted with quality inputs.</p></div><span class="menu-price">₦25,000</span></div><div class="menu-card-actions"><span class="menu-detail-tag" onclick="scrollToSection('contact')">Order Now →</span></div></div>
+          </article>
+
+          <article class="menu-card special-card" data-category="special">
+            <div class="menu-card-photo menu-card-photo--placeholder special-ph"><span>🎂</span></div>
+            <div class="menu-card-content"><div class="menu-card-header"><div><h3 class="menu-item-name">Iced Cake</h3><p class="menu-item-desc">Fully customisable infused cake — flavour, design, and size on request.</p></div><span class="menu-price">Custom</span></div><div class="menu-card-actions"><span class="menu-detail-tag" onclick="scrollToSection('contact')">Get a Quote →</span></div></div>
+          </article>
+
+        </div><!-- /menu-grid -->
+
+        <div class="potency-banner reveal">
+          <span class="potency-icon">⚡</span>
+          <p><strong>Extra Potent</strong> — Boost any item's potency for an additional <strong>₦2,000</strong>. Mention it when placing your order.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DOSAGE GUIDE SECTION
+    ============================================================ -->
+    <section class="guide-section" id="guide">
+      <div class="container">
+        <div class="section-label reveal">Know Your Dose</div>
+        <h2 class="section-title reveal delay-1">Dosage Guides</h2>
+        <p class="section-sub reveal delay-2">Always start low and go slow. Wait 30–45 minutes before taking more. Click any card to view the full guide.</p>
+
+        <div class="guide-grid">
+          <div class="guide-card reveal delay-1" onclick="openGuideModal('brownies')" role="button" tabindex="0">
+            <div class="guide-card-img"><img src="brownie-guide.jpeg" alt="Brownies dosage guide" loading="lazy" /><div class="guide-card-overlay"><span>View Guide ↗</span></div></div>
+            <div class="guide-card-body"><h4>Brownies</h4><div class="guide-tiers"><span class="tier low">Low: ½ piece · wait 30–45 min</span><span class="tier high">High: 1 piece · wait 30–45 min</span></div></div>
+          </div>
+          <div class="guide-card reveal delay-2" onclick="openGuideModal('cookies')" role="button" tabindex="0">
+            <div class="guide-card-img"><img src="cookie-guide.jpeg" alt="Cookies dosage guide" loading="lazy" /><div class="guide-card-overlay"><span>View Guide ↗</span></div></div>
+            <div class="guide-card-body"><h4>Cookies</h4><div class="guide-tiers"><span class="tier low">Low: ½ piece · wait 30–45 min</span><span class="tier high">High: 1 piece · wait 30–45 min</span></div></div>
+          </div>
+          <div class="guide-card reveal delay-3" onclick="openGuideModal('chinchin')" role="button" tabindex="0">
+            <div class="guide-card-img"><img src="chinchin-guide.jpeg" alt="Chin-Chin dosage guide" loading="lazy" /><div class="guide-card-overlay"><span>View Guide ↗</span></div></div>
+            <div class="guide-card-body"><h4>Chin-Chin</h4><div class="guide-tiers"><span class="tier low">Low: 3–4 pieces · wait 30–45 min</span><span class="tier high">High: 4–6 pieces · wait 30–45 min</span></div></div>
+          </div>
+          <div class="guide-card reveal delay-4" onclick="openGuideModal('gummies')" role="button" tabindex="0">
+            <div class="guide-card-img"><img src="gummie-guide.jpeg" alt="Gummies dosage guide" loading="lazy" /><div class="guide-card-overlay"><span>View Guide ↗</span></div></div>
+            <div class="guide-card-body"><h4>Gummies</h4><div class="guide-tiers"><span class="tier low">Low: 3–4 pieces · wait 30–45 min</span><span class="tier high">High: 4–6 pieces · wait 30–45 min</span></div></div>
+          </div>
+          <div class="guide-card reveal delay-1" onclick="openGuideModal('chocolate')" role="button" tabindex="0">
+            <div class="guide-card-img"><img src="chocolate-guide.jpeg" alt="Chocolate Bar dosage guide" loading="lazy" /><div class="guide-card-overlay"><span>View Guide ↗</span></div></div>
+            <div class="guide-card-body"><h4>Chocolate Bar</h4><div class="guide-tiers"><span class="tier low">Low: ½ bar · wait 30–45 min</span><span class="tier high">High: Same recommended</span></div></div>
+          </div>
+          <div class="guide-card reveal delay-2" onclick="openGuideModal('cloudcream')" role="button" tabindex="0">
+            <div class="guide-card-img"><img src="cloudcream-guide.jpeg" alt="Cloudcream dosage guide" loading="lazy" /><div class="guide-card-overlay"><span>View Guide ↗</span></div></div>
+            <div class="guide-card-body"><h4>Cloudcream</h4><div class="guide-tiers"><span class="tier low">Low: ½ bowl · wait 30–45 min</span><span class="tier high">High: Same recommended</span></div></div>
+          </div>
+          <div class="guide-card reveal delay-3" onclick="openGuideModal('cloudtails')" role="button" tabindex="0">
+            <div class="guide-card-img"><img src="cloud-tails-guide.jpeg" alt="CloudTails dosage guide" loading="lazy" /><div class="guide-card-overlay"><span>View Guide ↗</span></div></div>
+            <div class="guide-card-body"><h4>CloudTails</h4><div class="guide-tiers"><span class="tier low">Low: ½ pouch · wait 30–45 min</span><span class="tier high">High: Same recommended</span></div></div>
+          </div>
+        </div>
+
+        <div class="safety-notice reveal">
+          <span>⚠️</span>
+          <p>Edibles take longer to kick in than other methods — typically <strong>30–90 minutes</strong>. Always wait before redosing. Keep away from children. Not suitable for pregnant individuals.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+    ============================================================ -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-label reveal">What People Say</div>
+        <h2 class="section-title reveal delay-1">Loved by<br /><em>the community.</em></h2>
+        <div class="testi-grid">
+          <div class="testi-card reveal delay-1">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The brownies are genuinely the best I've had. Dense, fudgy, and perfectly dosed — I've been ordering every two weeks since I first tried them. The chocolate chip ones are elite."</p>
+            <div class="testi-author"><div class="testi-avatar">A</div><div><strong>Adaeze O.</strong><span>Lagos</span></div></div>
+          </div>
+          <div class="testi-card reveal delay-2">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Ordered a gift box for a friend's birthday — they were absolutely blown away by the packaging and the quality. The gummies especially. Will definitely be using Edibility again."</p>
+            <div class="testi-author"><div class="testi-avatar">K</div><div><strong>Kemi B.</strong><span>Abuja</span></div></div>
+          </div>
+          <div class="testi-card reveal delay-3">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The Cloudcream on that dark cone is something else. Had it at a small get-together and it was the highlight of the night. Consistent, smooth, and the effect was perfect."</p>
+            <div class="testi-author"><div class="testi-avatar">T</div><div><strong>Tunde F.</strong><span>Lagos</span></div></div>
+          </div>
+          <div class="testi-card reveal delay-4">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"I love that they include the dosage guide — as someone still learning their tolerance, it made the whole experience so much more comfortable. The chin chin is genuinely addictive."</p>
+            <div class="testi-author"><div class="testi-avatar">Z</div><div><strong>Zainab M.</strong><span>Port Harcourt</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================ -->
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div class="about-text">
+          <div class="section-label reveal">Our Story</div>
+          <h2 class="section-title reveal delay-1">Born from a love<br /><em>of craft & flavour.</em></h2>
+          <p class="reveal delay-2">Edibility started with a simple belief: infused edibles shouldn't feel like a compromise. Too often the experience is either unpleasant to eat, inconsistently dosed, or both. We set out to change that.</p>
+          <p class="reveal delay-3">Every product is handcrafted in small batches using quality ingredients and careful technique. We obsess over flavour first — because a brownie that tastes extraordinary is one you'll actually enjoy, not just tolerate.</p>
+          <p class="reveal delay-4">From intimate personal orders to large event packages and bespoke gift boxes, Edibility is built for people who expect more.</p>
+          <div class="about-stats reveal delay-5">
+            <div class="stat"><span class="stat-num">7+</span><span class="stat-label">Product Lines</span></div>
+            <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Handcrafted</span></div>
+            <div class="stat"><span class="stat-num">24hr</span><span class="stat-label">Turnaround</span></div>
+          </div>
+        </div>
+        <div class="about-visual reveal delay-2">
+          <div class="about-img-block">
+            <div class="about-img-main"><img src="chocolate.jpeg" alt="Edibility premium brownie" /></div>
+            <div class="about-img-secondary"><img src="gummies2.jpeg" alt="Edibility gummies" /></div>
+            <div class="about-quote">"Quality you can taste.<br />Precision you can trust."</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT / ORDER
+    ============================================================ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-label reveal">Get In Touch</div>
+        <h2 class="section-title reveal delay-1">Ready to Order?</h2>
+        <p class="section-sub reveal delay-2">Reach us directly on WhatsApp or Instagram, or fill out the form and we'll get back to you.</p>
+        <div class="contact-inner">
+          <div class="contact-channels reveal delay-2">
+            <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="channel-btn whatsapp-btn" id="whatsappBtn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.861L.054 23.25a.75.75 0 0 0 .916.948l5.546-1.452A11.944 11.944 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.662-.497-5.198-1.368l-.372-.22-3.852 1.009 1.03-3.74-.242-.386A9.952 9.952 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Order on WhatsApp
+            </a>
+            <a href="https://instagram.com/edibility" target="_blank" rel="noopener" class="channel-btn instagram-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              DM on Instagram
+            </a>
+          </div>
+          <form class="contact-form reveal delay-3" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="e.g. Adaeze Okafor" required /></div>
+              <div class="form-group"><label for="phone">Phone / WhatsApp</label><input type="tel" id="phone" name="phone" placeholder="+234 XXX XXX XXXX" /></div>
+            </div>
+            <div class="form-group"><label for="items">What would you like to order?</label><input type="text" id="items" name="items" placeholder="e.g. 4 slices chocolate brownie, 6 gummies..." /></div>
+            <div class="form-group"><label for="message">Additional notes</label><textarea id="message" name="message" rows="4" placeholder="Flavour preferences, delivery details, special requests..."></textarea></div>
+            <button type="submit" class="btn-primary form-submit">Send Order Request</button>
+            <p class="form-note">We'll confirm your order via WhatsApp within a few hours.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Edibility</span>
+        <p>Premium infused edibles, handcrafted<br />with care and flavour-forward intention.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a><a href="#menu">Menu</a>
+        <a href="#guide">Dosage Guide</a><a href="#about">About</a><a href="#contact">Order</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com/edibility" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.861L.054 23.25a.75.75 0 0 0 .916.948l5.546-1.452A11.944 11.944 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.662-.497-5.198-1.368l-.372-.22-3.852 1.009 1.03-3.74-.242-.386A9.952 9.952 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 Edibility. All rights reserved. · For adults 18+ only.</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       PRODUCT DETAIL MODAL
+  ============================================================ -->
+  <div class="modal-overlay" id="productModal" role="dialog" aria-modal="true" aria-label="Product details">
+    <div class="modal-box">
+      <button class="modal-close" id="productModalClose" aria-label="Close">✕</button>
+      <div class="modal-content" id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       GUIDE MODAL (shows full guide image)
+  ============================================================ -->
+  <div class="modal-overlay" id="guideModal" role="dialog" aria-modal="true" aria-label="Dosage guide">
+    <div class="modal-box modal-box--guide">
+      <button class="modal-close" id="guideModalClose" aria-label="Close">✕</button>
+      <div class="modal-content" id="guideModalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
